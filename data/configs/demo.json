@@ -1,0 +1,46 @@
+{
+  "configVersion": "v1",
+  "rules": [
+    {
+      "id": "us-mobile-users",
+      "type": "geo",
+      "condition": { "country": "US" },
+      "variantId": "us-focused"
+    },
+    {
+      "id": "mobile-users",
+      "type": "device",
+      "condition": { "deviceType": "mobile" },
+      "variantId": "mobile-optimized"
+    },
+    {
+      "id": "returning-visitors",
+      "type": "visitor",
+      "condition": { "visitorId": "user123" },
+      "variantId": "returning-user"
+    }
+  ],
+  "variants": [
+    {
+      "id": "us-focused",
+      "headline": "Welcome to Our American Store!",
+      "flags": ["us_market", "premium"]
+    },
+    {
+      "id": "mobile-optimized",
+      "headline": "Shop on Mobile - Fast & Easy",
+      "flags": ["mobile", "quick_checkout"]
+    },
+    {
+      "id": "returning-user",
+      "headline": "Welcome Back! Check Out What's New",
+      "flags": ["returning", "personalized"]
+    },
+    {
+      "id": "default",
+      "headline": "Welcome to Our Store",
+      "flags": ["standard"]
+    }
+  ],
+  "fallbackVariantId": "default"
+}
